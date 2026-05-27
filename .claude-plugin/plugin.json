@@ -1,0 +1,8 @@
+{
+  "name": "software-design",
+  "description": "Opinionated, entity-driven software design principles. Use when designing, structuring, naming, picking abstractions, or reviewing architecture.",
+  "author": {
+    "name": "huttarichard",
+    "url": "https://github.com/huttarichard"
+  }
+}

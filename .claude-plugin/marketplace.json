@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "software-design",
+  "description": "Opinionated, entity-driven software design principles skill for Claude Code.",
+  "owner": {
+    "name": "huttarichard",
+    "url": "https://github.com/huttarichard"
+  },
+  "plugins": [
+    {
+      "name": "software-design",
+      "description": "Entity-driven, OOP-leaning, composition-first design principles. Calls out which principle is being applied inline.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
